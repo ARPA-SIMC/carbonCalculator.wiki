@@ -8,8 +8,8 @@ Welcome to the carbonCalculator wiki!
 
 #### Prepare the data
 - data for credits and debits computation can be entered in the CarbonCalculator google form
-- you can test input data with this TEST form: *************
-- when the form is complete you can save the data as csv file *************
+- you can test the input data for the credits computation with this TEST form: *************
+- when the form is complete you can save the data as csv file ************* (specificare come)
 - put your csv files in the directory *carbonCalculator\data*
 - in the distribution you can found two test files for credits and debits (testInputCredits.csv and testInputDebits.csv)
 
@@ -18,7 +18,7 @@ Welcome to the carbonCalculator wiki!
 - load credits or debits csv files with the File menu
 - compute credits or debits with the Run menu
 - Warning and error messages warn you if any data is wrong
-- for each field a synthetic summary is provided: *************
+- for each field a synthetic summary is provided: the budget in CO2eq and if the credits satisfy the GECO2 project specifications
 
 #### Output 
 - the output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
