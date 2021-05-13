@@ -31,7 +31,7 @@
 - Fausto Tomei ftomei@arpae.it
 
 ## License
-CRITERIA-1D has been developed in the framework of IT-HR GECO2 project
+carbonCalculator has been developed in the framework of IT-HR GECO2 project
 under contract issued by [ARPAE Hydro-Meteo-Climate Service](https://github.com/ARPA-SIMC), Emilia-Romagna, Italy
 
 The code is released under the GNU GPL-3.0 License
