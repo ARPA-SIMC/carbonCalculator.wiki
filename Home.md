@@ -13,7 +13,7 @@ Welcome to the carbonCalculator wiki!
 - put your csv files in the directory *carbonCalculator\data*
 - in the distribution you can found two test files for credits and debits (testInputCredits.csv and testInputDebits.csv)
 
-### Compute
+### Run calculator
 - run *carbonCalculator\bin\carbonCalculator.exe*
 - load credits or debits csv files with the File menu
 - compute credits or debits with the Run menu
