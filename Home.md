@@ -23,5 +23,5 @@ Welcome to the carbonCalculator wiki!
 #### Output 
 - the output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
 - the databases will be saved in the directory *carbonCalculator\data*
-- see the table *carbon_dynamics* for  *************
-- see the table *carbon_budget*  for  *************
+- see the table *carbon_dynamics* for  ************* (info)
+- see the table *carbon_budget*  for  ************* (info)
