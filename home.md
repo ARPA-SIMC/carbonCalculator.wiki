@@ -13,8 +13,8 @@
 
 #### Run calculator
 - run *carbonCalculator\bin\carbonCalculator.exe*
-- load credits or debits csv files with the File menu
-- compute credits or debits with the Run menu
+- load credits or debits csv files with the *File* menu
+- compute credits or debits with the *Run* menu
 - Warning and error messages warn you if any data is wrong
 - for each field a synthetic summary is provided: the carbon budget in CO2eq and if the credits satisfy the GECO2 specifications
 
