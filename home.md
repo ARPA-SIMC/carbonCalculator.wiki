@@ -21,9 +21,9 @@
 
 ![](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/img/GUI.png)
 
-## Output 
-- the output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
-- the databases will be saved in the directory *carbonCalculator\data*
+## Output
+- the output will be saved in the directory *carbonCalculator\data*
+- output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
 - see the table *carbon_dynamics* for  ************* (add info)
 - see the table *carbon_budget*  for  ************* (add info)
 
