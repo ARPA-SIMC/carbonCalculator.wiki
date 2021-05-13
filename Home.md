@@ -11,7 +11,7 @@ Welcome to the carbonCalculator wiki!
 - you can test the input data for the credits computation with this TEST form: *************
 - when the form is complete you can save the data as csv file ************* (specificare come)
 - put your csv files in the directory *carbonCalculator\data*
-- in the distribution you can found two test files for credits and debits (testInputCredits.csv and testInputDebits.csv)
+- in the distribution you can found two test input files (testInputCredits.csv and testInputDebits.csv)
 
 #### Run calculator
 - run *carbonCalculator\bin\carbonCalculator.exe*
