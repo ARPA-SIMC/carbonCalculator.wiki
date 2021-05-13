@@ -7,7 +7,7 @@
 #### Prepare the data
 - data for credits and debits computation can be entered in the CarbonCalculator google form
 - you can test the input data for the credits computation with this [TEST form](https://docs.google.com/forms/u/0/d/1Gw6nlyhnI3iMNLgSk1AZQWuYMsK9TpLsZgLTIC9b6VU/edit?fromCopy=true)
-- when the form is complete you can save the data as csv file ************* (specificare come)
+- when the form is complete you can save the data as csv file: go to 'Risposte' --> 'scarica risposte (.csv)'
 - put your csv files in the directory *carbonCalculator\data*
 - in the distribution you can found two test input files (testInputCredits.csv and testInputDebits.csv)
 
@@ -21,5 +21,5 @@
 #### Output 
 - the output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
 - the databases will be saved in the directory *carbonCalculator\data*
-- see the table *carbon_dynamics* for  ************* (info)
-- see the table *carbon_budget*  for  ************* (info)
+- see the table *carbon_dynamics* for  ************* (add info)
+- see the table *carbon_budget*  for  ************* (add info)
