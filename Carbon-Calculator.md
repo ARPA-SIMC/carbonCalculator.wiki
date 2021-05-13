@@ -1,5 +1,3 @@
-Welcome to the carbonCalculator wiki!
-***
 **Carbon Calculator** is a kit to compute the LCA in cropland, developed in the framework of IT-HR GECO2 project.
 
 #### Installation (Windows)
