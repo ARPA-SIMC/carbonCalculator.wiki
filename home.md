@@ -1,27 +1,37 @@
 **Carbon Calculator** is a kit to compute the LCA in cropland, developed in the framework of IT-HR GECO2 project.
 
-#### Installation (Windows)
+## Installation (Windows)
 - download [carbonCalculator_WIN64.zip](https://github.com/ARPA-SIMC/carbonCalculator/releases/download/V1.1.0/carbonCalculator_WIN64.zip)
 - unzip files on your local path, for example in *C:\carbonCalculator*
 
-#### Prepare the data
+## Prepare the data
 - data for credits and debits computation can be entered in the CarbonCalculator google form
 - you can test the input data for the credits computation with this [TEST form](https://docs.google.com/forms/u/0/d/1Gw6nlyhnI3iMNLgSk1AZQWuYMsK9TpLsZgLTIC9b6VU/edit?fromCopy=true)
 - when the form is complete you can save the data as csv file: go to 'Risposte' --> 'scarica risposte (.csv)'
 - put your csv files in the directory *carbonCalculator\data*
 - in the distribution you can found two test input files (testInputCredits.csv and testInputDebits.csv)
 
-#### Run calculator
+## Run calculator
 - run *carbonCalculator\bin\carbonCalculator.exe*
 - load credits or debits csv files with the *File* menu
 - compute credits or debits with the *Run* menu
 - warning and error messages warn you if any data is wrong
 - for each field a synthetic summary is provided: the carbon budget in CO2eq and if the credits satisfy the GECO2 specifications
 
-#### Output 
+![](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/img/GUI.png)
+
+## Output 
 - the output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
 - the databases will be saved in the directory *carbonCalculator\data*
 - see the table *carbon_dynamics* for  ************* (add info)
 - see the table *carbon_budget*  for  ************* (add info)
 
-![](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/img/GUI.png)
+## Authors
+- Antonio Volta avolta@arpae.it
+- Fausto Tomei ftomei@arpae.it
+
+## License
+CRITERIA-1D has been developed in the framework of IT-HR GECO2 project
+under contract issued by [ARPAE Hydro-Meteo-Climate Service](https://github.com/ARPA-SIMC), Emilia-Romagna, Italy
+
+Code is released under the GNU GPL license.
