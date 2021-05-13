@@ -34,4 +34,4 @@
 CRITERIA-1D has been developed in the framework of IT-HR GECO2 project
 under contract issued by [ARPAE Hydro-Meteo-Climate Service](https://github.com/ARPA-SIMC), Emilia-Romagna, Italy
 
-Code is released under the GNU GPL license.
+The code is released under the GNU GPL-3.0 License
