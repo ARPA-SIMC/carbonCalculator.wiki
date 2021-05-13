@@ -18,7 +18,7 @@ Welcome to the carbonCalculator wiki!
 - load credits or debits csv files with the File menu
 - compute credits or debits with the Run menu
 - Warning and error messages warn you if any data is wrong
-- for each field a synthetic summary is provided: the budget in CO2eq and if the credits satisfy the GECO2 project specifications
+- for each field a synthetic summary is provided: the carbon budget in CO2eq and if the credits satisfy the GECO2 specifications
 
 #### Output 
 - the output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
