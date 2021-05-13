@@ -23,3 +23,5 @@
 - the databases will be saved in the directory *carbonCalculator\data*
 - see the table *carbon_dynamics* for  ************* (add info)
 - see the table *carbon_budget*  for  ************* (add info)
+
+![](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/img/GUI.png)
