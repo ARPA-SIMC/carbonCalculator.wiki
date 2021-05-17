@@ -7,6 +7,9 @@
 ## Prepare the data
 - data for credits and debits computation can be entered in the CarbonCalculator google form
 - you can test the input data for the credits computation with this [TEST form](https://docs.google.com/forms/u/0/d/1Gw6nlyhnI3iMNLgSk1AZQWuYMsK9TpLsZgLTIC9b6VU/edit?fromCopy=true)
+- you can find further information about how to fill out the form at the following links:
+    1) [vademecum_english](https://drive.google.com/file/d/1-z-mXps9UX0MlJQT8Ivg3SxELGgdPFot/view?usp=sharing);
+    2) [vademecum_italian](https://drive.google.com/file/d/1kUP7NaqbFrDOrCa0xvNuDNPKFO9jBLtb/view?usp=sharing);  
 - when the form is complete you can save the data as csv file: go to 'Risposte' --> 'scarica risposte (.csv)'
 - put your csv files in the directory *carbonCalculator\data*
 - in the distribution you can found two test input files (testInputCredits.csv and testInputDebits.csv)
