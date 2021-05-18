@@ -5,19 +5,19 @@
 - unzip files on your local path, for example in *C:\carbonCalculator*
 
 ## Prepare the data
-- data for credits and debits computation can be entered in the CarbonCalculator google form
+- data for credits and debts computation can be entered in the CarbonCalculator google form
 - you can test the input data for the credits computation with this [TEST form](https://docs.google.com/forms/u/0/d/1Gw6nlyhnI3iMNLgSk1AZQWuYMsK9TpLsZgLTIC9b6VU/edit?fromCopy=true)
 - you can find further information about how to fill out the form at the following links:
     1) [Vademecum_English](https://drive.google.com/file/d/1-z-mXps9UX0MlJQT8Ivg3SxELGgdPFot/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1kUP7NaqbFrDOrCa0xvNuDNPKFO9jBLtb/view?usp=sharing);  
 - when the form is complete you can save the data on google form as csv file: go to 'Risposte' --> 'scarica risposte (.csv)'
 - put your csv files in the directory *carbonCalculator\data*
-- in the distribution you can found two test input files (testInputCredits.csv and testInputDebits.csv)
+- in the distribution you can found two test input files (testInputCredits.csv and testInputDebts.csv)
 
 ## Run calculator
 - run *carbonCalculator\bin\carbonCalculator.exe*
-- load credits or debits csv files with the *File* menu
-- compute credits or debits with the *Run* menu
+- load credits or debts csv files with the *File* menu
+- compute credits or debts with the *Run* menu
 - please insert a name for the output db that identify your area (for example: GECO2_ER.db)
 - warning and error messages warn you if any data is wrong
 - for each field a synthetic summary is provided: the carbon budget in CO2eq and if the credits satisfy the GECO2 specifications
