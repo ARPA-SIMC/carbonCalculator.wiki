@@ -27,8 +27,8 @@
 ## Output
 - the output will be saved in the directory *carbonCalculator\data*
 - output file is a SQLite database, download https://sqlitebrowser.org/ to manage data
-- see the table *carbon_dynamics* for  ************* (add info)
-- see the table *carbon_budget*  for  ************* (add info)
+- see the table *carbon_dynamics* in order to assess the detailed calculation of carbon sequestration and emission based on the implemented conservative practices.
+- see the table *carbon_budget*  in order to get the field credits and in order to assess the budget at both,hectare and field scale. Budget of aboveground biomass is computed separately and then aggregated to get the carbon credits. 
 
 ## Authors
 - Antonio Volta avolta@arpae.it
