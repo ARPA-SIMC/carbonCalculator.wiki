@@ -6,11 +6,11 @@
 
 ## Prepare the data
 - data for credits and debts computation can be entered in the CarbonCalculator google form
-- you can test the input data for the credits computation with this [TEST form](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing)
+- you can test the input data for the credits computation with this [TEST form](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/prefill)
 - you can find further information about how to fill out the form at the following links:
     1) [Vademecum_English](https://drive.google.com/file/d/1-z-mXps9UX0MlJQT8Ivg3SxELGgdPFot/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1kUP7NaqbFrDOrCa0xvNuDNPKFO9jBLtb/view?usp=sharing);  
-- when the form is complete you can save the data on google form as csv file: go to 'Risposte' --> 'scarica risposte (.csv)'
+- when the form is complete you can save the data as csv file: go to [TEST form edit](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 'Risposte' --> 'scarica risposte (.csv)
 - put your csv files in the directory *carbonCalculator\data*
 - in the distribution you can found two test input files (testInputCredits.csv and testInputDebts.csv)
 
