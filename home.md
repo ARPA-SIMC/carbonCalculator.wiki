@@ -18,7 +18,7 @@ risposte --> visualizza risposte in fogli --> file --> scarica --> valori separa
 
 ## Run calculator
 - run `carbonCalculator\bin\carbonCalculator.exe` (`carbonCalculator.app` on Mac)
-- only on Mac: choose the position of file `DATA\carbonCalculatorParameters.db`
+- only on Mac: select the path of file `DATA\carbonCalculatorParameters.db`
 - load credits or debts csv files with the `File` menu
 - compute credits or debts with the `Run` menu
 - please insert a name for the output db that identify your area (for example: GECO2_ER.db)
