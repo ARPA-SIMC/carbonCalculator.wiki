@@ -17,7 +17,7 @@ risposte --> visualizza risposte in fogli --> file --> scarica --> valori separa
 - in the distribution you can found two test input files (testInputCredits.csv and testInputDebts.csv)
 
 ## Run calculator
-- run `carbonCalculator\bin\carbonCalculator.exe`
+- run `carbonCalculator\bin\carbonCalculator.exe` (.app on Mac)
 - load credits or debts csv files with the `File` menu
 - compute credits or debts with the `Run` menu
 - please insert a name for the output db that identify your area (for example: GECO2_ER.db)
