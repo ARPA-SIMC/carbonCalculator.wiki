@@ -14,7 +14,7 @@
 >  [download data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
 - put your csv files in the directory `carbonCalculator\data`
-- in the distribution you can found two test input files (testInputCredits.csv and testInputDebts.csv)
+- in the distribution you can find two test input files (testInputCredits.csv and testInputDebts.csv)
 
 ## Run calculator
 - run `carbonCalculator\bin\carbonCalculator.exe` (`carbonCalculator.app` on Mac)
