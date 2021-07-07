@@ -6,26 +6,23 @@
 - unzip files on your local path, for example in `C:\carbonCalculator`
 
 ## Prepare the data (credits)
-- data for credits computation can be entered in this [TEST form](https://docs.google.com/forms/d/e/1FAIpQLSdPeljPTG7-rAJoVaoI9UGrLJ1fZrdbeGLa2-uXL5fRfnnqag/viewform?usp=sf_link)
+- data for credits computation can be entered in this [CREDITS form](https://docs.google.com/forms/d/e/1FAIpQLSdPeljPTG7-rAJoVaoI9UGrLJ1fZrdbeGLa2-uXL5fRfnnqag/viewform?usp=sf_link)
 - you can find information about how to fill out the form at the following links:
     1) [Vademecum_English](https://drive.google.com/file/d/1-z-mXps9UX0MlJQT8Ivg3SxELGgdPFot/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1kUP7NaqbFrDOrCa0xvNuDNPKFO9jBLtb/view?usp=sharing);  
 - when the form is complete you can save the data as csv file at this link:
->  [download data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 
+>  [download credits data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
 - put your csv files in the directory `carbonCalculator\data`
-- in the distribution you can find the test input file (testInputCredits.csv)
+- in the distribution you can find a test input file (testInputCredits.csv)
 
 ## Prepare the data (debts)
-- data for debts computation can be entered in this [TEST form](https://docs.google.com/forms/d/e/1FAIpQLSdPeljPTG7-rAJoVaoI9UGrLJ1fZrdbeGLa2-uXL5fRfnnqag/viewform?usp=sf_link)
-- you can find information about how to fill out the form at the following links:
-    1) [Vademecum_English](https://drive.google.com/file/d/1-z-mXps9UX0MlJQT8Ivg3SxELGgdPFot/view?usp=sharing);
-    2) [Vademecum_Italian](https://drive.google.com/file/d/1kUP7NaqbFrDOrCa0xvNuDNPKFO9jBLtb/view?usp=sharing);  
+- data for debts computation can be entered in this [DEBTS form](https://docs.google.com/forms/d/e/1FAIpQLSdPeljPTG7-rAJoVaoI9UGrLJ1fZrdbeGLa2-uXL5fRfnnqag/viewform?usp=sf_link)
 - when the form is complete you can save the data as csv file at this link:
->  [download data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 
+>  [download debts data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
 - put your csv files in the directory `carbonCalculator\data`
-- in the distribution you can find two test input files (testInputCredits.csv and testInputDebts.csv)
+- in the distribution you can find a test input file (testInputDebts.csv)
 
 
 ## Run calculator
