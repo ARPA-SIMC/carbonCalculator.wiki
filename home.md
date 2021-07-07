@@ -11,15 +11,15 @@
     1) [Vademecum_English](https://drive.google.com/file/d/1-z-mXps9UX0MlJQT8Ivg3SxELGgdPFot/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1kUP7NaqbFrDOrCa0xvNuDNPKFO9jBLtb/view?usp=sharing);  
 - when the form is complete you can save the data as csv file at this link:
->  [download credits data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 
+>  [download credits data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing)
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
 - put your csv files in the directory `carbonCalculator\data`
 - in the distribution you can find a test input file (testInputCredits.csv)
 
 ## Prepare the data (debts)
-- data for debts computation can be entered in this [DEBTS form](https://docs.google.com/forms/d/e/1FAIpQLSdPeljPTG7-rAJoVaoI9UGrLJ1fZrdbeGLa2-uXL5fRfnnqag/viewform?usp=sf_link)
+- data for debts computation can be entered in this [DEBTS form](https://docs.google.com/forms/d/e/1FAIpQLSeOAaO2Aj5V6JfUr0y9vyXU_ahHDK-x-kqbwjbnNh4KWjH1rw/viewform?usp=sf_link)
 - when the form is complete you can save the data as csv file at this link:
->  [download debts data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing) 
+>  [download debts data](https://docs.google.com/forms/d/1BSlw-bbA2SRvCDDaoOBewPDhbajr5OTP0TQsU-tHhyE/edit?usp=sharing) 
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
 - put your csv files in the directory `carbonCalculator\data`
 - in the distribution you can find a test input file (testInputDebts.csv)
