@@ -8,8 +8,8 @@
 ## Prepare the data (credits)
 - data for credits computation can be entered in this [CREDITS form](https://docs.google.com/forms/d/e/1FAIpQLSdPeljPTG7-rAJoVaoI9UGrLJ1fZrdbeGLa2-uXL5fRfnnqag/viewform?usp=sf_link)
 - you can find information about how to fill out the form at the following links:
-    1) [Vademecum_English](https://drive.google.com/file/d/1-z-mXps9UX0MlJQT8Ivg3SxELGgdPFot/view?usp=sharing);
-    2) [Vademecum_Italian](https://drive.google.com/file/d/1kUP7NaqbFrDOrCa0xvNuDNPKFO9jBLtb/view?usp=sharing);  
+    1) [Vademecum_English](https://drive.google.com/file/d/1HZRBWSncd4HvaTdnxsxWq9GeLpabXAJn/view?usp=sharing);
+    2) [Vademecum_Italian](https://drive.google.com/file/d/1RE2i3SJRHOI5D0krIQBK__Daf_rIjfK3/view?usp=sharing);  
 - when the form is complete you can save the data as csv file at this link:
 >  [download credits data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing)
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
