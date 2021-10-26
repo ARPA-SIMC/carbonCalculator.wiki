@@ -18,6 +18,8 @@ risposte --> visualizza risposte in fogli --> file --> scarica --> valori separa
 
 ## Prepare the data (debts)
 - data for debts computation can be entered in this [DEBTS form](https://docs.google.com/forms/d/e/1FAIpQLSeOAaO2Aj5V6JfUr0y9vyXU_ahHDK-x-kqbwjbnNh4KWjH1rw/viewform?usp=sf_link)
+- you can find information about how to fill out the form at the following link:
+   [Vademecum_Buyers_English](https://drive.google.com/file/d/13HOTqH4yFyrO3vdh0DwvA6fgaGpLz9x4/view?usp=sharing);
 - when the form is complete you can save the data as csv file at this link:
 >  [download debts data](https://docs.google.com/forms/d/1BSlw-bbA2SRvCDDaoOBewPDhbajr5OTP0TQsU-tHhyE/edit?usp=sharing) 
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
