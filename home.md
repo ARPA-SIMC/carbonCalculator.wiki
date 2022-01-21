@@ -1,7 +1,7 @@
 **Carbon Calculator** is a kit to compute the carbon budget in cropland at field level, developed in the framework of IT-HR GECO2 project.
 
 ## Installation
-- Windows: [carbonCalculator_WIN64.zip](https://github.com/ARPA-SIMC/carbonCalculator/releases/download/V1.2.0/carbonCalculator_WIN64.zip)
+- Windows: [carbonCalculator_WIN64.zip](https://github.com/ARPA-SIMC/carbonCalculator/releases/download/V1.3.0/carbonCalculator_WIN64.zip)
 - MacOS: [carbonCalculator_MACOS.zip](https://github.com/ARPA-SIMC/carbonCalculator/releases/download/V1.2.0/carbonCalculator_MACOS.zip)
 - unzip files on your local path, for example in `C:\carbonCalculator`
 
