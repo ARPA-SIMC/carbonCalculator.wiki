@@ -6,12 +6,12 @@
 - unzip files on your local path, for example in `C:\carbonCalculator`
 
 ## Prepare the data (credits)
-- data for credits computation can be entered in this [CREDITS form](https://docs.google.com/forms/d/e/1FAIpQLSdPeljPTG7-rAJoVaoI9UGrLJ1fZrdbeGLa2-uXL5fRfnnqag/viewform?usp=sf_link)
+- data for credits computation can be entered in this [CREDITS form](https://docs.google.com/forms/d/e/1FAIpQLScx9QkDX13uRLRg4JHMKUuAJzOLskBQEEy34AK5riniIEJ85A/viewform?usp=pp_url)
 - you can find information about how to fill out the form at the following links:
     1) [Vademecum_English](https://drive.google.com/file/d/1HZRBWSncd4HvaTdnxsxWq9GeLpabXAJn/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1RE2i3SJRHOI5D0krIQBK__Daf_rIjfK3/view?usp=sharing);  
 - when the form is complete you can save the data as csv file at this link:
->  [download credits data](https://docs.google.com/forms/d/132qHIIpIknaFmNRBzoKHlSzlhD9iE5DAnwsMqOrewrE/edit?usp=sharing)
+>  [download credits data](https://docs.google.com/forms/d/1Jr_nv4Jv1L-zMiC2djt9cmvEUqrO5pHmu_dCXTrfrQU/edit)
 risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
 - put your csv files in the directory `carbonCalculator\data`
 - in the distribution you can find a test input file (testInputCredits.csv)
