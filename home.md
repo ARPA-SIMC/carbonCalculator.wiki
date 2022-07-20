@@ -6,25 +6,21 @@
 - unzip files on your local path, for example in `C:\carbonCalculator`
 
 ## Prepare the data (credits)
-- data for credits computation can be entered in this [CREDITS form](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_buyer_template.pdf)
+- data for credits computation can be entered in this [TEMPLATE FORM FOR SELLERS](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_seller_template.pdf)
 - you can find information about how to fill out the form at the following links:
     1) [Vademecum_English](https://drive.google.com/file/d/1HZRBWSncd4HvaTdnxsxWq9GeLpabXAJn/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1RE2i3SJRHOI5D0krIQBK__Daf_rIjfK3/view?usp=sharing);  
-- when the form is complete you can save the data as csv file at this link:
->  [download credits data](https://docs.google.com/forms/d/1Jr_nv4Jv1L-zMiC2djt9cmvEUqrO5pHmu_dCXTrfrQU/edit)
-risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
+- when the form is complete you can save the data as csv file;
 - put your csv files in the directory `carbonCalculator\data`
 - in the distribution you can find a test input file (testInputCredits.csv)
 
 ## Prepare the data (debts)
-- data for debts computation can be entered in this [DEBTS form](https://docs.google.com/forms/d/e/1FAIpQLSeOAaO2Aj5V6JfUr0y9vyXU_ahHDK-x-kqbwjbnNh4KWjH1rw/viewform?usp=sf_link)
+- data for debts computation can be entered in this [DEBTS FORM FOR BUYERS](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_buyer_template.pdf)
 - you can find information about how to fill out the form at the following link:
 
    [Vademecum_Buyers_English](https://drive.google.com/file/d/13HOTqH4yFyrO3vdh0DwvA6fgaGpLz9x4/view?usp=sharing);
-- when the form is complete you can save the data as csv file at this link:
->  [download debts data](https://docs.google.com/forms/d/1BSlw-bbA2SRvCDDaoOBewPDhbajr5OTP0TQsU-tHhyE/edit?usp=sharing) 
-risposte --> visualizza risposte in fogli --> file --> scarica --> valori separati da virgole (.csv)
-- put your csv files in the directory `carbonCalculator\data`
+- when the form is complete you can save the data as csv file;
+- put your csv files in the directory `carbonCalculator\data`;
 - in the distribution you can find a test input file (testInputDebts.csv)
 
 
