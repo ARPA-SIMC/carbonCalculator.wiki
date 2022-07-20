@@ -6,7 +6,7 @@
 - unzip files on your local path, for example in `C:\carbonCalculator`
 
 ## Prepare the data (credits)
-- data for credits computation can be entered in this [CREDITS form](https://docs.google.com/forms/d/e/1FAIpQLScx9QkDX13uRLRg4JHMKUuAJzOLskBQEEy34AK5riniIEJ85A/viewform?usp=pp_url)
+- data for credits computation can be entered in this [CREDITS form](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_buyer_template.pdf)
 - you can find information about how to fill out the form at the following links:
     1) [Vademecum_English](https://drive.google.com/file/d/1HZRBWSncd4HvaTdnxsxWq9GeLpabXAJn/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1RE2i3SJRHOI5D0krIQBK__Daf_rIjfK3/view?usp=sharing);  
