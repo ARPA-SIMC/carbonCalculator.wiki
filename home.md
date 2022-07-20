@@ -6,7 +6,7 @@
 - unzip files on your local path, for example in `C:\carbonCalculator`
 
 ## Prepare the data (credits)
-- data for credits computation can be entered in this [TEMPLATE FORM FOR SELLERS](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_seller_template.pdf)
+- data for credits computation can be entered in a form as this [TEMPLATE FORM FOR SELLERS](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_seller_template.pdf)
 - you can find information about how to fill out the form at the following links:
     1) [Vademecum_English](https://drive.google.com/file/d/1HZRBWSncd4HvaTdnxsxWq9GeLpabXAJn/view?usp=sharing);
     2) [Vademecum_Italian](https://drive.google.com/file/d/1RE2i3SJRHOI5D0krIQBK__Daf_rIjfK3/view?usp=sharing);  
@@ -15,7 +15,7 @@
 - in the distribution you can find a test input file (testInputCredits.csv)
 
 ## Prepare the data (debts)
-- data for debts computation can be entered in this [DEBTS FORM FOR BUYERS](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_buyer_template.pdf)
+- data for debts computation can be entered in a form as this [DEBTS FORM FOR BUYERS](https://github.com/ARPA-SIMC/carbonCalculator/blob/master/DOC/GECO2_buyer_template.pdf)
 - you can find information about how to fill out the form at the following link:
 
    [Vademecum_Buyers_English](https://drive.google.com/file/d/13HOTqH4yFyrO3vdh0DwvA6fgaGpLz9x4/view?usp=sharing);
